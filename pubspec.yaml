@@ -1,0 +1,81 @@
+name: hris_smart_assistant
+description: HRIS Smart Assistant - Offline First Flutter HR Application with AI Assistant
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Dependency Injection
+  get_it: ^8.0.3
+  injectable: ^2.5.0
+
+  # Routing
+  auto_route: ^9.3.0+1
+
+  # Networking
+  dio: ^5.7.0
+  pretty_dio_logger: ^1.4.0
+
+  # Functional / Equality
+  dartz: ^0.10.1
+  equatable: ^2.0.7
+
+  # Local Database / Storage
+  drift: ^2.22.1
+  sqlite3_flutter_libs: ^0.5.26
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.3
+
+  # Serialization
+  json_annotation: ^4.9.0
+  freezed_annotation: ^2.4.4
+
+  # Env
+  flutter_dotenv: ^5.2.1
+
+  # Utilities
+  intl: ^0.20.2
+  uuid: ^4.5.1
+
+  # ML Kit / Image
+  google_mlkit_text_recognition: ^0.15.1
+  image_picker: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+  # Code Generation
+  build_runner: ^2.4.13
+  injectable_generator: ^2.6.2
+  auto_route_generator: ^9.0.0
+  drift_dev: ^2.22.1
+  json_serializable: ^6.9.0
+  freezed: ^2.5.7
+
+  # Testing
+  mocktail: ^1.0.4
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
